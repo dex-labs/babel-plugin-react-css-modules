@@ -6,7 +6,7 @@ Object.defineProperty(exports, "__esModule", {
 exports.default = getLocalIdent;
 exports.unescape = void 0;
 var _cssLoader = require("css-loader");
-var _TemplatedPathPlugin = _interopRequireDefault(require("webpack/lib/template/TemplatedPathPlugin"));
+var _TemplatedPathPlugin = _interopRequireDefault(require("webpack/lib/TemplatedPathPlugin"));
 var _createHash = _interopRequireDefault(require("webpack/lib/util/createHash"));
 function _interopRequireDefault(e) { return e && e.__esModule ? e : { default: e }; }
 /**
