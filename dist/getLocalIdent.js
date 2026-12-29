@@ -6,7 +6,7 @@ Object.defineProperty(exports, "__esModule", {
 exports.default = getLocalIdent;
 exports.unescape = void 0;
 var _cssLoader = require("css-loader");
-var _TemplatedPathPlugin = _interopRequireDefault(require("webpack/lib/TemplatedPathPlugin"));
+var _TemplatedPathPlugin = _interopRequireDefault(require("webpack/lib/template/TemplatedPathPlugin"));
 var _createHash = _interopRequireDefault(require("webpack/lib/util/createHash"));
 function _interopRequireDefault(e) { return e && e.__esModule ? e : { default: e }; }
 /**
@@ -161,8 +161,8 @@ const unescape = string => {
 exports.unescape = unescape;
 const escapeLocalIdent = localident => escape(localident
 
-// For `[hash]` placeholder
-.replace(/^((-?\d)|--)/u, '_$1').replace(filenameReservedRegex, '-').replace(reControlChars, '-').replace(/\./gu, '-'));
+  // For `[hash]` placeholder
+  .replace(/^((-?\d)|--)/u, '_$1').replace(filenameReservedRegex, '-').replace(reControlChars, '-').replace(/\./gu, '-'));
 function getLocalIdent(loaderContext, localIdentName, localName, {
   clazz,
   ...options
